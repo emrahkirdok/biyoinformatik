@@ -42,6 +42,10 @@ Her sunucuda ufak tefek farklılıklar bulunmakta, ama genel kullanım mantığ�
 + Filogenetik [PDF](https://drive.google.com/file/d/1o2CeFeQ2ol6UPOQe1Wh2SJLeFUWYapPd/view?usp=sharing)
     + UPGMA ile Ağaç [WORD](https://docs.google.com/document/d/1wOaGv1VLQYV5Njexa18EZWW01T1At59y/edit?usp=sharing&ouid=116337412973117641488&rtpof=true&sd=true)
 
++ Çalışma dosyaları (Eyüp Emir Uzun):
+    + DNA dizi hizalama çalışma örnekleri [PDF](https://drive.google.com/file/d/1WZYSMVfOpJ_HxjXyH0pnOk97iXEZUEQB/view?usp=sharing)
+    + UPGMA çalışma örnekleri [PDF](https://drive.google.com/file/d/1FH1kWfonC_BMgUPr33loJA3_RWluRQWp/view?usp=sharing)
+
 ## Ödevlerin hazırlanması
 
 Ders kapsamında biyoinformatik analiz temelli ödevler verilecektir. Bu ödevlerin hazırlanması için aşağıdaki belgeyi taslak olarak kullanabilirsiniz. Hazırlayacağınız ödev tabii ki çalıştığınız konuya göre örnek verilen ödevden farklılaşmalı, ama temel bir taslak olarak kullanabilirsiniz:
