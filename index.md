@@ -46,6 +46,26 @@ Her sunucuda ufak tefek farklılıklar bulunmakta, ama genel kullanım mantığ�
     + DNA dizi hizalama çalışma örnekleri [PDF](https://drive.google.com/file/d/1WZYSMVfOpJ_HxjXyH0pnOk97iXEZUEQB/view?usp=sharing)
     + UPGMA çalışma örnekleri [PDF](https://drive.google.com/file/d/1FH1kWfonC_BMgUPr33loJA3_RWluRQWp/view?usp=sharing)
 
+Hizalama ve varyant çağırma [PPTX](https://docs.google.com/presentation/d/1n2SughF53E1E8IckgLtsXmB4Fh79ijjW/edit?usp=sharing&ouid=116337412973117641488&rtpof=true&sd=true)
++ Hizalama kılavuzu [PPTX](https://docs.google.com/presentation/d/1OHkdMCZsdqcc_w2XmpsJiFqsAya9telAaGAkCRs9mvA/edit?usp=sharing)
++ Hizalama kılavuzu [WORD](https://docs.google.com/document/d/1wgy-rnp3-9daa5PfN2Fe2MYITwBkH1Q1fDqatPymkSY/edit?usp=sharing)
++ Hizalama ve varyant çağırma dersi
+    + Covid referans genomu [Fasta](https://drive.google.com/file/d/1q_I6vmS2MxHl4jfzvXFtaPARqA6Uxwm1/view?usp=sharing)
+    + Covid ileri okumaları (ERR4082748) [fastq.gz](https://drive.google.com/file/d/1k0itARUqieTEdDLUGp3GlBzZ3N2wPTxj/view?usp=sharing)
+    + Covid geri okumaları (ERR4082748) [fastq.gz](https://drive.google.com/file/d/1GzTlND5Kc1-eZQYlvaKn9V0GHHwC-Fk9/view?usp=sharing)
+    + Covid verileri internet sites [site](https://www.ncbi.nlm.nih.gov/sars-cov-2/)
+    + Hizalama Galaxy kullanım slaytları [PPTX](https://docs.google.com/presentation/d/1pfmauxPhFBuKU-SH1-q1gkiuBHz5Vm-H/edit?usp=sharing&ouid=116337412973117641488&rtpof=true&sd=true)
+    + Genotip ve varyant çağırma Galaxy kullanım slaytları [PPT](https://docs.google.com/presentation/d/138DkEBmDJir6pdsq-38ysHD5tdBtJ8daBc_8VuQIOp4/edit?usp=sharing)
+    + Snippy aracı ile hizalama ve varyant çağırma [WORD](https://docs.google.com/document/d/17e55kWoHYN_RaEyPrWZHJYinZ5MTr4KmYfGGfDP0loE/edit?usp=sharing)
+    + Snippy aracı ile hizalama ve varyant çağırma [PPTX](https://docs.google.com/presentation/d/1U670HtYQW6BezaWofaJiqJpQctllSzdJ1fPy4LJUHK0/edit?usp=sharing)
+    + Snippy aracı ile hizalama ve varyant çağırma (güncellenmiş)[PPTX](https://docs.google.com/presentation/d/1Vro8mDCh_K5xMtJlP8ZEoR6zT5PVRm2MJB7BwrRkh0E/edit?usp=sharing)
+    + Ders ekibinin hazıraldığı BCFtools ile varyant çağırma ve filtreleme [PPTX](https://docs.google.com/presentation/d/1pZKYguF-ZM7PVzTzx_ITSHC0vj6S_k1K/edit?usp=sharing&ouid=116337412973117641488&rtpof=true&sd=true)
+
++ 15-12-2026 tarihinde işlenen varyant çağırma analizi dersi:
+    + Maximum Likelihood ile genotip çağırma [Word](https://docs.google.com/document/d/1sanKmM5zEocsYxYWPnRKKnsOQplToALy/edit?usp=sharing&ouid=116337412973117641488&rtpof=true&sd=true)
+    + Genotipleme soruları (Ece Tümkaya)[Görsel](https://drive.google.com/file/d/1DB31gGQQhu6J6W874_rxWUO5LWpkU5Yz/view?usp=sharing)
+    + Genotipleme soruları, cevaplar (Ece Tümkaya)[Görsel](https://drive.google.com/file/d/1Unll8_v5U3IWYwdeQvubzmCmPqmmiLJk/view?usp=sharing)
+
 ## Ödevlerin hazırlanması
 
 Ders kapsamında biyoinformatik analiz temelli ödevler verilecektir. Bu ödevlerin hazırlanması için aşağıdaki belgeyi taslak olarak kullanabilirsiniz. Hazırlayacağınız ödev tabii ki çalıştığınız konuya göre örnek verilen ödevden farklılaşmalı, ama temel bir taslak olarak kullanabilirsiniz:
@@ -88,23 +108,7 @@ Ders kapsamında biyoinformatik analiz temelli ödevler verilecektir. Bu ödevle
     + ClustalW çoklu hizalama algoritması [Link](https://www.ebi.ac.uk/jdispatcher/msa/clustalo)
     + Simple phylogeny [Link](https://www.ebi.ac.uk/jdispatcher/phylogeny/simple_phylogeny)
 
-+ Hizalama ve varyant çağırma [PPTX](https://docs.google.com/presentation/d/1n2SughF53E1E8IckgLtsXmB4Fh79ijjW/edit?usp=sharing&ouid=116337412973117641488&rtpof=true&sd=true)
-+ Hizalama kılavuzu [PPTX](https://docs.google.com/presentation/d/1OHkdMCZsdqcc_w2XmpsJiFqsAya9telAaGAkCRs9mvA/edit?usp=sharing)
-+ Hizalama kılavuzu [WORD](https://docs.google.com/document/d/1wgy-rnp3-9daa5PfN2Fe2MYITwBkH1Q1fDqatPymkSY/edit?usp=sharing)
-+ Hizalama ve varyant çağırma dersi
-    + Covid referans genomu [Fasta](https://drive.google.com/file/d/1q_I6vmS2MxHl4jfzvXFtaPARqA6Uxwm1/view?usp=sharing)
-    + Covid ileri okumaları (ERR4082748) [fastq.gz](https://drive.google.com/file/d/1k0itARUqieTEdDLUGp3GlBzZ3N2wPTxj/view?usp=sharing)
-    + Covid geri okumaları (ERR4082748) [fastq.gz](https://drive.google.com/file/d/1GzTlND5Kc1-eZQYlvaKn9V0GHHwC-Fk9/view?usp=sharing)
-    + Covid verileri internet sites [site](https://www.ncbi.nlm.nih.gov/sars-cov-2/)
-    + Hizalama Galaxy kullanım slaytları [PPTX](https://docs.google.com/presentation/d/1pfmauxPhFBuKU-SH1-q1gkiuBHz5Vm-H/edit?usp=sharing&ouid=116337412973117641488&rtpof=true&sd=true)
-    + Genotip ve varyant çağırma Galaxy kullanım slaytları [PPT](https://docs.google.com/presentation/d/138DkEBmDJir6pdsq-38ysHD5tdBtJ8daBc_8VuQIOp4/edit?usp=sharing)
-    + Maximum Likelihood ile genotip çağırma [Word](https://docs.google.com/document/d/1sanKmM5zEocsYxYWPnRKKnsOQplToALy/edit?usp=sharing&ouid=116337412973117641488&rtpof=true&sd=true)
-    + Snippy aracı ile hizalama ve varyant çağırma [WORD](https://docs.google.com/document/d/17e55kWoHYN_RaEyPrWZHJYinZ5MTr4KmYfGGfDP0loE/edit?usp=sharing)
-    + Snippy aracı ile hizalama ve varyant çağırma [PPTX](https://docs.google.com/presentation/d/1U670HtYQW6BezaWofaJiqJpQctllSzdJ1fPy4LJUHK0/edit?usp=sharing)
-    + Snippy aracı ile hizalama ve varyant çağırma (güncellenmiş)[PPTX](https://docs.google.com/presentation/d/1Vro8mDCh_K5xMtJlP8ZEoR6zT5PVRm2MJB7BwrRkh0E/edit?usp=sharing)
-    + Ders ekibinin hazıraldığı BCFtools ile varyant çağırma ve filtreleme [PPTX](https://docs.google.com/presentation/d/1pZKYguF-ZM7PVzTzx_ITSHC0vj6S_k1K/edit?usp=sharing&ouid=116337412973117641488&rtpof=true&sd=true)
-    + Genotipleme soruları (Ece Tümkaya)[Görsel](https://drive.google.com/file/d/1DB31gGQQhu6J6W874_rxWUO5LWpkU5Yz/view?usp=sharing)
-    + Genotipleme soruları, cevaplar (Ece Tümkaya)[Görsel](https://drive.google.com/file/d/1Unll8_v5U3IWYwdeQvubzmCmPqmmiLJk/view?usp=sharing)
+
 + Derste oluşturduğumuz biyoinformatik iş hattı [EU Galaxy Link](https://usegalaxy.eu/u/emrahkirdok/w/biyoinformatik-is-hatti)
 
 ## Lisans seviyesi biyoinformatik
